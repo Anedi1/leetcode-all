@@ -1,5 +1,6 @@
 // 20 Valid Parentheses
 // Language: Java
+// First recorded: 2025-02-12 17:22:08 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
