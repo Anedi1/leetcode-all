@@ -1,5 +1,6 @@
 # 26 Remove Duplicates from Sorted Array
 # Language: Python
+# First recorded: 2025-05-07 16:41:11 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
