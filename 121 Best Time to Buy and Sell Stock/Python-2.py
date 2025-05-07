@@ -1,5 +1,6 @@
 # 121 Best Time to Buy and Sell Stock
 # Language: Python
+# First recorded: 2025-05-07 17:40:23 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
