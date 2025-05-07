@@ -1,5 +1,6 @@
 # 392 Is Subsequence
 # Language: Python
+# First recorded: 2025-05-07 20:33:08 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
