@@ -1,5 +1,6 @@
 # 125 Valid Palindrome
 # Language: Python
+# First recorded: 2025-05-08 13:43:09 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
