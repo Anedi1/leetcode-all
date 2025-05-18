@@ -1,5 +1,6 @@
 # 88 Merge Sorted Array
 # Language: Python
+# First recorded: 2025-05-18 09:59:54 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
