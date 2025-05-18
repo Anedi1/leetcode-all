@@ -1,5 +1,6 @@
 # 303 Range Sum Query - Immutable
 # Language: Python
+# First recorded: 2025-05-18 10:49:16 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
