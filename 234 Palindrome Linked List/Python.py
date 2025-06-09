@@ -1,5 +1,6 @@
 # 234 Palindrome Linked List
 # Language: Python
+# First recorded: 2025-06-09 11:21:26 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
