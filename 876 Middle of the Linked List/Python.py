@@ -1,5 +1,6 @@
 # 876 Middle of the Linked List
 # Language: Python
+# First recorded: 2025-06-13 21:38:26 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
