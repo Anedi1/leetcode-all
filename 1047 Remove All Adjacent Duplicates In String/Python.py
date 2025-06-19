@@ -1,5 +1,6 @@
 # 1047 Remove All Adjacent Duplicates In String
 # Language: Python
+# First recorded: 2025-06-19 20:05:29 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
