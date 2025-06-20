@@ -1,5 +1,6 @@
 # 496 Next Greater Element I
 # Language: Python
+# First recorded: 2025-06-20 19:28:18 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
