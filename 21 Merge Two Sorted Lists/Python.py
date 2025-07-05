@@ -1,5 +1,6 @@
 # 21 Merge Two Sorted Lists
 # Language: Python
+# First recorded: 2025-07-05 19:33:51 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
