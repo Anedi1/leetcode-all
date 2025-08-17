@@ -1,5 +1,6 @@
 # 189 Rotate Array
 # Language: Python
+# First recorded: 2025-08-17 17:52:30 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
