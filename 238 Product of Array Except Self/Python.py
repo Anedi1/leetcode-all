@@ -1,5 +1,6 @@
 # 238 Product of Array Except Self
 # Language: Python
+# First recorded: 2025-08-18 18:13:28 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 # Original submission note: Beats 93.45% (metric unspecified)
