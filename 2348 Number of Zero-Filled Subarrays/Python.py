@@ -1,5 +1,6 @@
 # 2348 Number of Zero-Filled Subarrays
 # Language: Python
+# First recorded: 2025-09-03 14:57:18 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
