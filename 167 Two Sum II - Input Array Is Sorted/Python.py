@@ -1,5 +1,6 @@
 # 167 Two Sum II - Input Array Is Sorted
 # Language: Python
+# First recorded: 2025-09-16 13:36:20 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
