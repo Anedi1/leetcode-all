@@ -1,5 +1,6 @@
 # 144 Binary Tree Preorder Traversal
 # Language: Python
+# First recorded: 2025-10-01 15:25:51 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
