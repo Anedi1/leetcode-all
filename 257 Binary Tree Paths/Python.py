@@ -1,5 +1,6 @@
 # 257 Binary Tree Paths
 # Language: Python
+# First recorded: 2025-10-14 09:14:30 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
