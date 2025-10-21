@@ -1,5 +1,6 @@
 # 543 Diameter of Binary Tree
 # Language: Python
+# First recorded: 2025-10-21 10:05:47 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
