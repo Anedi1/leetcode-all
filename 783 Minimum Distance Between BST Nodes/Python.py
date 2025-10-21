@@ -1,5 +1,6 @@
 # 783 Minimum Distance Between BST Nodes
 # Language: Python
+# First recorded: 2025-10-21 07:41:07 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
