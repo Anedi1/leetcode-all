@@ -1,5 +1,6 @@
 # 530 Minimum Absolute Difference in BST
 # Language: Python
+# First recorded: 2025-10-21 08:17:14 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
