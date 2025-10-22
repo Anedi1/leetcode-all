@@ -1,5 +1,6 @@
 # 206 Reverse Linked List
 # Language: Python
+# First recorded: 2025-10-22 14:37:39 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
