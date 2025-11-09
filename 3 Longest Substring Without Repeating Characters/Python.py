@@ -1,5 +1,6 @@
 # 3 Longest Substring Without Repeating Characters
 # Language: Python
+# First recorded: 2025-11-09 15:12:53 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
