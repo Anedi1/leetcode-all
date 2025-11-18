@@ -1,5 +1,6 @@
 // 110 Balanced Binary Tree
 // Language: Java
+// First recorded: 2025-11-18 11:04:08 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
