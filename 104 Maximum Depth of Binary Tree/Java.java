@@ -1,5 +1,6 @@
 // 104 Maximum Depth of Binary Tree
 // Language: Java
+// First recorded: 2025-11-19 10:28:16 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
