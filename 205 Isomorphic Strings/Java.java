@@ -1,5 +1,6 @@
 // 205 Isomorphic Strings
 // Language: Java
+// First recorded: 2025-11-24 13:09:15 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
