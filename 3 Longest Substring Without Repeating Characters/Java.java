@@ -1,5 +1,6 @@
 // 3 Longest Substring Without Repeating Characters
 // Language: Java
+// First recorded: 2025-11-25 09:24:09 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
