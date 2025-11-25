@@ -1,5 +1,6 @@
 // 128 Longest Consecutive Sequence
 // Language: Java
+// First recorded: 2025-11-25 11:32:18 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
