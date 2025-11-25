@@ -1,5 +1,6 @@
 // 696 Count Binary Substrings
 // Language: Java
+// First recorded: 2025-11-25 08:14:41 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
