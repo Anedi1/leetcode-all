@@ -1,5 +1,6 @@
 // 125 Valid Palindrome
 // Language: Java
+// First recorded: 2025-11-28 10:42:00 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
