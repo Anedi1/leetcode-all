@@ -1,5 +1,6 @@
 // 230 Kth Smallest Element in a BST
 // Language: Java
+// First recorded: 2025-11-28 10:19:14 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
