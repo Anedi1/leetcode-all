@@ -1,5 +1,6 @@
 # 1513 Number of Substrings With Only 1s
 # Language: Python
+# First recorded: 2025-12-16 18:35:06 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
