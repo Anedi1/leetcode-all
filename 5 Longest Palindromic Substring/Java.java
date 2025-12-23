@@ -1,5 +1,6 @@
 // 5 Longest Palindromic Substring
 // Language: Java
+// First recorded: 2025-12-23 11:25:31 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
