@@ -1,5 +1,6 @@
 # 111 Minimum Depth of Binary Tree
 # Language: Python
+# First recorded: 2026-01-26 10:29:31 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
