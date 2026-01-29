@@ -1,5 +1,6 @@
 # 1822 Sign of the Product of an Array
 # Language: Python
+# First recorded: 2026-01-29 10:18:04 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
