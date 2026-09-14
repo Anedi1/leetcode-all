@@ -1,5 +1,6 @@
 // 49 Group Anagrams
 // Language: Java
+// First recorded: 2026-09-14 17:39:53 UTC
 // Runtime: Not recorded
 // Memory: Not recorded
 
