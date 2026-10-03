@@ -1,5 +1,6 @@
 # 1502 Can Make Arithmetic Progression From Sequence
 # Language: Python
+# First recorded: 2026-10-03 18:40:48 UTC
 # Runtime: Not recorded
 # Memory: Not recorded
 
