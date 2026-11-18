@@ -1,5 +1,6 @@
 # 26 Remove Duplicates from Sorted Array
 # Language: Python
+# First recorded: 2026-11-18 10:48:58 UTC
 # Runtime: 0 ms (beats 100%)
 # Memory: 20.4 MB (beats 81.28%)
 
