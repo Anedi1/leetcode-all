@@ -1,5 +1,6 @@
 # 122 Best Time to Buy and Sell Stock II
 # Language: Python
+# First recorded: 2026-11-21 16:07:04 UTC
 # Runtime: 1 ms (beats 84.71%)
 # Memory: 20.3 MB (beats 72.43%)
 
