@@ -1,5 +1,6 @@
 # 88 Merge Sorted Array
 # Language: Python
+# First recorded: 2026-11-25 11:14:14 UTC
 # Runtime: 1 ms (beats 11.2%)
 # Memory: 19.2 MB (beats 81.34%)
 
