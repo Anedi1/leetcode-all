@@ -2,13 +2,12 @@
 
 Each problem folder contains all saved implementations. Numbers distinguish versions within a language. Runtime and memory percentages show the share of LeetCode submissions beaten on the recorded run. A dash means no score was recorded.
 
-Dates show the earliest matching Git commit in either repository. All times are UTC. The list starts with the most recent version.
+Dates show the earliest matching Git commit in either repository. All times are UTC. The list starts with the most recent version. [Full Leetcode commit history](HISTORY.md) includes repeat submissions.
 
 | First recorded (UTC) | Problem | Solution | Runtime | Memory |
 | --- | --- | --- | --- | --- |
 | 2026-12-29 11:42:25 | 443 String Compression | [Python](443%20String%20Compression/Python.py) | 2 ms (37.53%) | 19.1 MB (76.84%) |
 | 2026-12-28 15:19:14 | 151 Reverse Words in a String | [Python 2](151%20Reverse%20Words%20in%20a%20String/Python-2.py) | 2 ms (24.64%) | 19.3 MB (37.81%) |
-| 2026-12-27 17:45:29 | 27 Remove Element | [Python](27%20Remove%20Element/Python.py) | 0 ms (100%) | 19.1 MB (56.78%) |
 | 2026-11-25 11:14:14 | 88 Merge Sorted Array | [Python 2](88%20Merge%20Sorted%20Array/Python-2.py) | 1 ms (11.2%) | 19.2 MB (81.34%) |
 | 2026-11-24 17:30:34 | 55 Jump Game | [Python](55%20Jump%20Game/Python.py) | 21 ms (53.79%) | 20.3 MB (73.07%) |
 | 2026-11-21 16:07:04 | 122 Best Time to Buy and Sell Stock II | [Python 2](122%20Best%20Time%20to%20Buy%20and%20Sell%20Stock%20II/Python-2.py) | 1 ms (84.71%) | 20.3 MB (72.43%) |
@@ -17,6 +16,8 @@ Dates show the earliest matching Git commit in either repository. All times are 
 | 2026-11-18 14:46:15 | 169 Majority Element | [Python 2](169%20Majority%20Element/Python-2.py) | 13 ms (47.08%) | 21.4 MB (80.97%) |
 | 2026-11-18 14:21:43 | 80 Remove Duplicates from Sorted Array II | [Python](80%20Remove%20Duplicates%20from%20Sorted%20Array%20II/Python.py) | 3 ms (54.99%) | 21 MB (46.78%) |
 | 2026-11-18 10:48:58 | 26 Remove Duplicates from Sorted Array | [Python 2](26%20Remove%20Duplicates%20from%20Sorted%20Array/Python-2.py) | 0 ms (100%) | 20.4 MB (81.28%) |
+| 2026-11-18 10:40:14 | 88 Merge Sorted Array | [Python 3](88%20Merge%20Sorted%20Array/Python-3.py) | 1 ms (10.78%) | 19.3 MB (60.54%) |
+| 2026-11-17 20:53:10 | 27 Remove Element | [Python](27%20Remove%20Element/Python.py) | 0 ms (100%) | 19.1 MB (56.78%) |
 | 2026-10-03 18:40:48 | 1502 Can Make Arithmetic Progression From Sequence | [Python](1502%20Can%20Make%20Arithmetic%20Progression%20From%20Sequence/Python.py) | — | — |
 | 2026-09-17 12:32:56 | 136 Single Number | [Java](136%20Single%20Number/Java.java) | — | — |
 | 2026-09-17 12:18:02 | 28 Find the Index of the First Occurrence in a String | [Python](28%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/Python.py) | — | — |
