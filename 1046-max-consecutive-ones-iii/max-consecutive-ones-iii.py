@@ -2,7 +2,6 @@ class Solution:
     def longestOnes(self, nums: list[int], k: int) -> int:
         l = 0
         r = 0
-        tempCount = 0 
         count = 0
         zeros = 0
 
